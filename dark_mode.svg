@@ -118,7 +118,7 @@ a:hover .value {fill: #58a6ff; text-decoration: underline;}
 
 <!-- OTDA -->
 <a href="https://github.com/driftywinds/otda" target="_blank" xlink:href="https://github.com/driftywinds/otda">
-<tspan x="550" y="620" class="cc">. </tspan><tspan class="key">OpenTodo for Android (Task app)</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">driftywinds/otda</tspan>
+<tspan x="550" y="620" class="cc">. </tspan><tspan class="key">Odot for OTD Servers (Tasks app)</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">driftywinds/odot</tspan>
 </a>
   
 <!-- Boond -->
